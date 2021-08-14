@@ -15,3 +15,9 @@ SCC also has some cool "placeholders" that u can imput in any RPC text field to 
 %objective% - Gets your Skyblock Objective
 %purse% - Gets your Skyblock Purse
 ```
+So for example
+`I have %fps% fps!`
+Will return 
+`I have 200 fps!`
+
+You can also use multiple Placeholders!
